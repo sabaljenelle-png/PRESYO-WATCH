@@ -1,0 +1,20 @@
+{
+  "javascript_workflow": "resident UI submission \u2192 secretary payment stage \u2192 resident simulated success \u2192 captain approval \u2192 secretary ready/release; monthly report shown",
+  "python_workflow": "monitor UI draft \u2192 publish \u2192 retract \u2192 delete; CSV duplicate clean and six-stage success",
+  "browser_errors": [],
+  "goqr": {
+    "status": 200,
+    "type": "image/png",
+    "bytes": 342
+  },
+  "frankfurter": {
+    "status": 200,
+    "body": {
+      "currency": "USD",
+      "date": "2026-12-06",
+      "note": "Indicative conversion only. Encoded prices and configured ceilings stay in PHP.",
+      "rate": "0.015614",
+      "source": "Frankfurter reference rates"
+    }
+  }
+}

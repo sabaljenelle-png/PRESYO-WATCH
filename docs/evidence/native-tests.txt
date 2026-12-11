@@ -1,0 +1,29 @@
+Executed 2026-12-06T14:33:06.390521+00:00
+Command: F:\Desktop\activities\cs1_py\.venv\Scripts\python.exe -m unittest discover -s tests -v
+
+test_alerts_recompute_when_publications_are_added_or_retracted (test_system.AppTests.test_alerts_recompute_when_publications_are_added_or_retracted) ... ok
+test_ceiling_edit_changes_future_validation_not_historical_snapshot (test_system.AppTests.test_ceiling_edit_changes_future_validation_not_historical_snapshot) ... ok
+test_csrf_and_unauthenticated_writes_fail (test_system.AppTests.test_csrf_and_unauthenticated_writes_fail) ... ok
+test_csv_import_parses_and_saves_real_rows (test_system.AppTests.test_csv_import_parses_and_saves_real_rows) ... ok
+test_draft_crud_and_atomic_unique_key (test_system.AppTests.test_draft_crud_and_atomic_unique_key) ... ok
+test_each_pipeline_stage_handles_normal_invalid_and_empty_cases (test_system.AppTests.test_each_pipeline_stage_handles_normal_invalid_and_empty_cases) ... ok
+test_exchange_success_cache_and_failure_are_mocked (test_system.AppTests.test_exchange_success_cache_and_failure_are_mocked) ... ok
+test_market_admin_scope_and_monitor_only_publication (test_system.AppTests.test_market_admin_scope_and_monitor_only_publication) ... ok
+test_pages_and_public_stats_work (test_system.AppTests.test_pages_and_public_stats_work) ... ok
+test_pagination_and_csv_scope (test_system.AppTests.test_pagination_and_csv_scope) ... ok
+test_pipeline_logs_six_stages_removes_duplicates_and_stores_drafts (test_system.AppTests.test_pipeline_logs_six_stages_removes_duplicates_and_stores_drafts) ... ok
+test_pipeline_rejects_bad_rows_without_partial_writes (test_system.AppTests.test_pipeline_rejects_bad_rows_without_partial_writes) ... ok
+test_pipeline_store_rolls_back_when_a_late_row_conflicts (test_system.AppTests.test_pipeline_store_rolls_back_when_a_late_row_conflicts) ... ok
+test_published_records_require_retraction_before_edit_or_delete (test_system.AppTests.test_published_records_require_retraction_before_edit_or_delete) ... ok
+test_registration_does_not_grant_staff_and_password_is_hashed (test_system.AppTests.test_registration_does_not_grant_staff_and_password_is_hashed) ... ok
+test_seed_is_repeatable_and_accounts_are_authenticatable (test_system.AppTests.test_seed_is_repeatable_and_accounts_are_authenticatable) ... ok
+test_validation_checks_ceiling_units_market_and_owner (test_system.AppTests.test_validation_checks_ceiling_units_market_and_owner) ... ok
+test_money_positive_negative_and_precision_boundaries (test_system.DomainTests.test_money_positive_negative_and_precision_boundaries) ... ok
+test_recursion_base_case_nested_case_and_error (test_system.DomainTests.test_recursion_base_case_nested_case_and_error) ... ok
+test_summary_uses_published_prices_and_only_matched_markets_for_change (test_system.DomainTests.test_summary_uses_published_prices_and_only_matched_markets_for_change) ... ok
+test_week_and_text_boundaries (test_system.DomainTests.test_week_and_text_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 4.767s
+
+OK

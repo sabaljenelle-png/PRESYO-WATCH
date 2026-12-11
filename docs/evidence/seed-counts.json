@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-12-06T14:33:08.631617+00:00",
+  "note": "Local database after browser verification; includes fictional QA actions. Fresh seed counts are in README.",
+  "roles": {
+    "consumer": 20,
+    "market_admin": 20,
+    "monitor": 20
+  },
+  "tables": {
+    "markets": 20,
+    "commodities": 20,
+    "users": 60,
+    "prices": 1620,
+    "alerts": 140,
+    "audit_logs": 1626,
+    "pipeline_runs": 21
+  }
+}

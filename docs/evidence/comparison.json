@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-12-06T14:26:15.234983+00:00",
+  "disclosure": "Baseline created during implementation; not historical evidence.",
+  "contract": "Average only published observations in selected commodity/week.",
+  "baseline": {
+    "expected": 50.0,
+    "actual": 55.0,
+    "passed": false
+  },
+  "engineered": {
+    "expected": 50.0,
+    "actual": 50.0,
+    "passed": true
+  }
+}
